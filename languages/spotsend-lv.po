@@ -1,0 +1,987 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Report a Place 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/spotsend\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-23T07:23:50+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: lv\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: spotsend\n"
+
+#. Plugin Name of the plugin
+#: spotsend.php
+#: includes/privacy.php:128
+msgid "SpotSend"
+msgstr "SpotSend"
+
+#. Description of the plugin
+#: spotsend.php
+msgid "A public form for visitors to send you a place, a problem to fix or a spot worth seeing, with categories, photos and their location, saved as reports in the admin and emailed to you."
+msgstr "Publiska veidlapa, ar kuru apmeklētāji jums atsūta vietu, problēmu, ko novērst, vai apskates vērtu vietu ar kategorijām, foto un atrašanās vietu. Ziņojumi tiek saglabāti administrācijas panelī un nosūtīti jums e-pastā."
+
+#. Author of the plugin
+#: spotsend.php
+msgid "Commerce Consulting Services"
+msgstr "Commerce Consulting Services"
+
+#. translators: %d: how many photos a report takes
+#: blocks/form/render.php:38
+#, php-format
+msgid "A report takes up to %d photo."
+msgid_plural "A report takes up to %d photos."
+msgstr[0] "Ziņojumam var pievienot līdz %d foto."
+msgstr[1] "Ziņojumam var pievienot līdz %d foto."
+msgstr[2] "Ziņojumam var pievienot līdz %d foto."
+
+#. translators: %d: the photo's number in the list, starting at 1
+#: blocks/form/render.php:40
+#, php-format
+msgid "Remove photo %d"
+msgstr "Noņemt %d. foto"
+
+#: blocks/form/render.php:41
+msgid "Add a photo"
+msgid_plural "Add photos"
+msgstr[0] "Pievienot foto"
+msgstr[1] "Pievienot foto"
+msgstr[2] "Pievienot foto"
+
+#. translators: %d: how many photos the visitor has added so far
+#: blocks/form/render.php:43
+#, php-format
+msgid "%d photo added"
+msgid_plural "%d photos added"
+msgstr[0] "Pievienots %d foto"
+msgstr[1] "Pievienoti %d foto"
+msgstr[2] "Pievienoti %d foto"
+
+#: blocks/form/render.php:70
+msgid "Website"
+msgstr "Mājaslapa"
+
+#: blocks/form/render.php:82
+#: includes/submit.php:94
+msgid "Please say where the place is."
+msgstr "Ieraksti, kur vieta atrodas."
+
+#. translators: 1: how many photos a report takes, 2: largest allowed photo size, e.g. "8 MB"
+#: blocks/form/render.php:116
+#, php-format
+msgid "Optional. %1$d photo, up to %2$s."
+msgid_plural "Optional. Up to %1$d photos, %2$s each."
+msgstr[0] "Nav obligāti. %1$d foto, līdz %2$s."
+msgstr[1] "Nav obligāti. Līdz %1$d foto, katrs līdz %2$s."
+msgstr[2] "Nav obligāti. Līdz %1$d foto, katrs līdz %2$s."
+
+#: blocks/map/render.php:32
+msgid "Map of resolved reports"
+msgstr "Atrisināto ziņojumu karte"
+
+#: includes/admin.php:15
+#: includes/post-type.php:20
+#: includes/post-type.php:21
+msgid "Report"
+msgstr "Ziņojums"
+
+#: includes/admin.php:21
+#: includes/submit.php:229
+msgid "not given"
+msgstr "nav norādīts"
+
+#: includes/admin.php:23
+#: includes/privacy.php:60
+msgid "Received"
+msgstr "Saņemts"
+
+#: includes/admin.php:24
+#: includes/admin.php:134
+#: includes/settings.php:384
+msgid "Categories"
+msgstr "Kategorijas"
+
+#: includes/admin.php:25
+#: includes/blocks.php:80
+#: includes/privacy.php:64
+msgid "Description"
+msgstr "Apraksts"
+
+#: includes/admin.php:26
+#: includes/admin.php:135
+#: includes/privacy.php:68
+msgid "Reported by"
+msgstr "Ziņotājs"
+
+#: includes/admin.php:35
+msgid "Coordinates"
+msgstr "Koordinātas"
+
+#: includes/admin.php:42
+#: includes/admin.php:136
+#: includes/blocks.php:83
+msgid "Photos"
+msgstr "Foto"
+
+#: includes/admin.php:51
+#: includes/privacy.php:72
+msgid "Email"
+msgstr "E-pasts"
+
+#: includes/admin.php:75
+#: includes/settings.php:403
+msgid "Mark as resolved"
+msgstr "Atzīmēt kā atrisinātu"
+
+#: includes/admin.php:96
+msgid "You are not allowed to resolve this report."
+msgstr "Tev nav tiesību atzīmēt šo ziņojumu."
+
+#. translators: %s: what a resolved report is called, e.g. "Resolved"
+#: includes/admin.php:124
+#: includes/post-type.php:51
+#, php-format
+msgid "Report status changed to \"%s\"."
+msgstr "Ziņojuma statuss nomainīts uz “%s”."
+
+#: includes/admin.php:133
+#: includes/privacy.php:56
+msgid "Place"
+msgstr "Vieta"
+
+#: includes/admin.php:137
+msgid "Status"
+msgstr "Statuss"
+
+#: includes/admin.php:164
+msgid "Waiting"
+msgstr "Gaida"
+
+#: includes/blocks.php:73
+msgid "Where is it?"
+msgstr "Kur tā vieta ir?"
+
+#: includes/blocks.php:74
+msgid "For example, the roadside by the bridge"
+msgstr "Piem., ceļmala pie tilta"
+
+#: includes/blocks.php:75
+msgid "An address, a landmark or coordinates."
+msgstr "Adrese, orientieris vai koordinātas."
+
+#: includes/blocks.php:76
+msgid "Use my location"
+msgstr "Mana atrašanās vieta"
+
+#: includes/blocks.php:77
+msgid "Choose on map"
+msgstr "Izvēlēties kartē"
+
+#: includes/blocks.php:78
+msgid "Tap the map where the place is, then drag the pin to adjust it."
+msgstr "Pieskarieties kartei vietā, kur tas ir, un pavelciet atzīmi, lai to precizētu."
+
+#: includes/blocks.php:79
+msgid "What is there?"
+msgstr "Kas tur ir?"
+
+#: includes/blocks.php:81
+msgid "How much, how long it has been there, how to get to it"
+msgstr "Cik daudz, cik ilgi tur ir, kā piekļūt"
+
+#: includes/blocks.php:82
+msgid "Optional, but it helps."
+msgstr "Nav obligāti, bet palīdz."
+
+#: includes/blocks.php:84
+msgid "Your name"
+msgstr "Tavs vārds"
+
+#: includes/blocks.php:85
+msgid "Optional."
+msgstr "Nav obligāti."
+
+#: includes/blocks.php:86
+msgid "Your email"
+msgstr "Tavs e-pasts"
+
+#: includes/blocks.php:87
+msgid "Optional. We will confirm that your report arrived, and can reply to you."
+msgstr "Nav obligāti. Apstiprināsim, ka ziņojums saņemts, un varēsim tev atbildēt."
+
+#: includes/blocks.php:88
+msgid "Send report"
+msgstr "Nosūtīt ziņojumu"
+
+#: includes/blocks.php:89
+#: includes/submit.php:80
+#: includes/submit.php:141
+msgid "Thank you! Your report has been sent."
+msgstr "Paldies! Ziņojums nosūtīts."
+
+#: includes/blocks.php:90
+msgid "Sending…"
+msgstr "Sūtu…"
+
+#: includes/blocks.php:91
+msgid "The report could not be sent. Please try again in a moment."
+msgstr "Neizdevās nosūtīt. Pamēģini vēlreiz pēc brīža."
+
+#: includes/blocks.php:92
+msgid "Finding your location…"
+msgstr "Nosaku atrašanās vietu…"
+
+#: includes/blocks.php:93
+msgid "Coordinates added."
+msgstr "Koordinātas pievienotas."
+
+#: includes/blocks.php:94
+msgid "Your location could not be found. Please type the place instead."
+msgstr "Neizdevās noteikt atrašanās vietu. Ieraksti vietu ar roku."
+
+#: includes/blocks.php:95
+msgid "Point set on the map."
+msgstr "Vieta atzīmēta kartē."
+
+#: includes/place-names.php:51
+msgid "Place names are turned off."
+msgstr "Vietu nosaukumi ir izslēgti."
+
+#: includes/place-names.php:69
+msgid "Too many lookups. Please try again shortly."
+msgstr "Pārāk daudz meklējumu. Lūdzu, mēģiniet vēlreiz pēc brīža."
+
+#: includes/place-names.php:93
+msgid "The place name could not be found."
+msgstr "Vietas nosaukumu neizdevās atrast."
+
+#. translators: %s: what a resolved report is called, e.g. "Resolved"
+#: includes/places-map.php:81
+#, php-format
+msgid "Report status changed to \"%s\". The report had no location, so this place is a draft: set the location, then publish."
+msgstr "Ziņojuma statuss nomainīts uz “%s”. Ziņojumam nebija atrašanās vietas, tāpēc šī vieta ir melnraksts: norādiet atrašanās vietu un tad publicējiet."
+
+#: includes/places-map.php:93
+msgid "Adding resolved reports to the map"
+msgstr "Atrisināto ziņojumu pievienošana kartei"
+
+#: includes/places-map.php:96
+msgid "Add a layer under Places → Layers first."
+msgstr "Vispirms pievienojiet slāni sadaļā Vietas → Slāņi."
+
+#: includes/places-map.php:104
+msgid "Reports without a category"
+msgstr "Ziņojumi bez kategorijas"
+
+#: includes/places-map.php:107
+msgid "Do not add"
+msgstr "Nepievienot"
+
+#: includes/post-type.php:19
+#: includes/post-type.php:26
+#: includes/settings.php:192
+msgid "Reports"
+msgstr "Ziņojumi"
+
+#: includes/post-type.php:22
+msgid "All reports"
+msgstr "Visi ziņojumi"
+
+#: includes/post-type.php:23
+msgid "Search reports"
+msgstr "Meklēt ziņojumus"
+
+#: includes/post-type.php:24
+msgid "No reports yet."
+msgstr "Ziņojumu vēl nav."
+
+#: includes/post-type.php:25
+msgid "No reports in the Trash."
+msgstr "Atkritnē nav ziņojumu."
+
+#: includes/post-type.php:49
+msgid "Report updated."
+msgstr "Ziņojums atjaunināts."
+
+#: includes/post-type.php:59
+msgid "Report saved."
+msgstr "Ziņojums saglabāts."
+
+#. translators: %s: number of reports
+#: includes/post-type.php:77
+#, php-format
+msgid "%s report updated."
+msgid_plural "%s reports updated."
+msgstr[0] "%s ziņojums atjaunināts."
+msgstr[1] "%s ziņojumi atjaunināti."
+msgstr[2] "Atjaunināts %s ziņojumu."
+
+#. translators: %s: number of reports
+#: includes/post-type.php:79
+#, php-format
+msgid "%s report not updated, somebody is editing it."
+msgid_plural "%s reports not updated, somebody is editing them."
+msgstr[0] "%s ziņojums netika atjaunināts, jo kāds to labo."
+msgstr[1] "%s ziņojumi netika atjaunināti, jo kāds tos labo."
+msgstr[2] "Netika atjaunināts %s ziņojumu, jo kāds tos labo."
+
+#. translators: %s: number of reports
+#: includes/post-type.php:81
+#, php-format
+msgid "%s report permanently deleted."
+msgid_plural "%s reports permanently deleted."
+msgstr[0] "%s ziņojums neatgriezeniski dzēsts."
+msgstr[1] "%s ziņojumi neatgriezeniski dzēsti."
+msgstr[2] "Neatgriezeniski dzēsts %s ziņojumu."
+
+#. translators: %s: number of reports
+#: includes/post-type.php:83
+#, php-format
+msgid "%s report moved to the Trash."
+msgid_plural "%s reports moved to the Trash."
+msgstr[0] "%s ziņojums pārvietots uz atkritni."
+msgstr[1] "%s ziņojumi pārvietoti uz atkritni."
+msgstr[2] "Uz atkritni pārvietots %s ziņojumu."
+
+#. translators: %s: number of reports
+#: includes/post-type.php:85
+#, php-format
+msgid "%s report restored from the Trash."
+msgid_plural "%s reports restored from the Trash."
+msgstr[0] "%s ziņojums atjaunots no atkritnes."
+msgstr[1] "%s ziņojumi atjaunoti no atkritnes."
+msgstr[2] "No atkritnes atjaunots %s ziņojumu."
+
+#: includes/privacy.php:48
+#: includes/privacy.php:85
+#: includes/privacy.php:104
+msgid "Place reports"
+msgstr "Ziņojumi par vietām"
+
+#. translators: %d: the photo's number within the report, starting at 1
+#: includes/privacy.php:79
+#, php-format
+msgid "Photo %d"
+msgstr "Foto %d"
+
+#: includes/privacy.php:129
+msgid "When you report a place, we store what you write in the form, the photos you add (with the location, camera and time details inside the files removed), and your location if you share it, so we can find and deal with the place. If you give your email address, we send you a confirmation that the report arrived and may reply to you; your name and email are not used for anything else. You can ask us to export or erase them. Erasing removes your name and email from your reports; the photos stay with the report."
+msgstr "Kad tu ziņo par vietu, mēs saglabājam formā rakstīto, pievienotos foto (no failiem izņemot tajos ierakstīto atrašanās vietu, kameras un laika informāciju) un tavu atrašanās vietu, ja tu to kopīgo, lai varētu vietu atrast un sakārtot. Ja norādi e-pastu, nosūtām apstiprinājumu, ka ziņojums saņemts, un varam tev atbildēt; vārdu un e-pastu citam nolūkam neizmantojam. Tu vari lūgt šos datus izsniegt vai dzēst. Dzēšot no taviem ziņojumiem tiek izņemts tavs vārds un e-pasts; foto paliek pie ziņojuma."
+
+#: includes/privacy.php:130
+msgid "If this site shows a map of resolved reports, a resolved report appears on it with the place as you described it, its categories, the day it was resolved and, if the site chooses, your first photo. Your name, email address and description are never shown."
+msgstr "Ja šajā vietnē ir atrisināto ziņojumu karte, atrisināts ziņojums tajā parādās ar tevis aprakstīto vietu, kategorijām, atrisināšanas dienu un, ja vietne tā izvēlas, tavu pirmo foto. Tavs vārds, e-pasts un apraksts netiek rādīti nekad."
+
+#. translators: %s: the map tile server's host name, e.g. tile.openstreetmap.org
+#: includes/privacy.php:134
+#, php-format
+msgid "If you open the map on the form, the map images are loaded from %s, which receives your IP address like any website you visit."
+msgstr "Ja veidlapā atverat karti, kartes attēli tiek ielādēti no %s, kas saņem jūsu IP adresi tāpat kā jebkura apmeklētā vietne."
+
+#: includes/settings.php:22
+#: includes/settings.php:133
+msgid "Litter"
+msgstr "Atkritumi"
+
+#: includes/settings.php:23
+msgid "Damage"
+msgstr "Bojājumi"
+
+#: includes/settings.php:24
+msgid "Hazard"
+msgstr "Bīstamība"
+
+#: includes/settings.php:25
+#: includes/settings.php:138
+#: includes/settings.php:151
+#: includes/settings.php:164
+msgid "Other"
+msgstr "Cits"
+
+#. translators: %s: the site's name
+#: includes/settings.php:52
+#, php-format
+msgid "Your report to %s"
+msgstr "Tavs ziņojums vietnei %s"
+
+#: includes/settings.php:57
+msgid "Thank you for your report. It has arrived, and we will look at it soon."
+msgstr "Paldies par ziņojumu! Tas ir saņemts, un drīz to apskatīsim."
+
+#: includes/settings.php:85
+#: includes/settings.php:410
+msgid "Resolved"
+msgstr "Atrisināts"
+
+#: includes/settings.php:131
+msgid "Problems to deal with"
+msgstr "Problēmas, kas jārisina"
+
+#: includes/settings.php:134
+msgid "Pothole"
+msgstr "Bedre"
+
+#. translators: a street light or lamp that does not work
+#: includes/settings.php:136
+msgid "Broken light"
+msgstr "Nedegoša laterna"
+
+#: includes/settings.php:137
+msgid "Fallen tree"
+msgstr "Nogāzies koks"
+
+#: includes/settings.php:144
+msgid "Places worth a visit"
+msgstr "Apmeklēšanas vērtas vietas"
+
+#: includes/settings.php:146
+msgid "Waterfall"
+msgstr "Ūdenskritums"
+
+#. translators: a notable rock or boulder in the landscape, as a category of places worth a visit
+#: includes/settings.php:148
+msgid "Rock"
+msgstr "Akmens"
+
+#: includes/settings.php:149
+msgid "Old building"
+msgstr "Sena ēka"
+
+#: includes/settings.php:150
+msgid "Viewpoint"
+msgstr "Skatu punkts"
+
+#: includes/settings.php:153
+msgid "Mark as visited"
+msgstr "Atzīmēt kā apmeklētu"
+
+#. translators: what a closed report about a place worth a visit is called
+#: includes/settings.php:155
+msgid "Visited"
+msgstr "Apmeklēts"
+
+#: includes/settings.php:158
+msgid "Sightings and finds"
+msgstr "Novērojumi un atradumi"
+
+#. translators: wild animals seen somewhere, as a category of sightings
+#: includes/settings.php:161
+msgid "Wildlife"
+msgstr "Savvaļas dzīvnieki"
+
+#: includes/settings.php:162
+msgid "Rare plant"
+msgstr "Rets augs"
+
+#: includes/settings.php:163
+msgid "Lost property"
+msgstr "Pazaudētas mantas"
+
+#: includes/settings.php:166
+msgid "Mark as checked"
+msgstr "Atzīmēt kā pārbaudītu"
+
+#. translators: what a closed report about a sighting or find is called
+#: includes/settings.php:168
+msgid "Checked"
+msgstr "Pārbaudīts"
+
+#: includes/settings.php:313
+#: includes/settings.php:343
+msgid "Report settings"
+msgstr "Ziņojumu iestatījumi"
+
+#: includes/settings.php:314
+msgid "Settings"
+msgstr "Iestatījumi"
+
+#: includes/settings.php:377
+msgid "Send reports to"
+msgstr "Sūtīt ziņojumus uz"
+
+#: includes/settings.php:380
+msgid "Each new report is emailed here. Leave empty to use the site admin email."
+msgstr "Katrs jauns ziņojums tiek nosūtīts uz šo adresi. Ja tukšs, tiek izmantots vietnes administratora e-pasts."
+
+#: includes/settings.php:387
+msgid "One per line. Visitors can tick any number of them. Leave empty to hide the question."
+msgstr "Pa vienai katrā rindā. Apmeklētāji var atzīmēt jebkuru skaitu. Ja tukšs, jautājums netiek rādīts."
+
+#: includes/settings.php:389
+msgid "Start from a set"
+msgstr "Sākt ar gatavu komplektu"
+
+#: includes/settings.php:391
+msgid "(none)"
+msgstr "(nav)"
+
+#: includes/settings.php:518
+msgid "Largest photo (MB)"
+msgstr "Lielākais foto (MB)"
+
+#. translators: %s: the server's upload limit, e.g. "64 MB"
+#: includes/settings.php:524
+#, php-format
+msgid "Capped at the server upload limit (%s)."
+msgstr "Ne vairāk kā servera augšupielādes ierobežojums (%s)."
+
+#: includes/settings.php:530
+msgid "Photos per report"
+msgstr "Foto vienā ziņojumā"
+
+#. translators: %d: how many files the server accepts in one upload, e.g. 20
+#: includes/settings.php:536
+#, php-format
+msgid "Capped at the number of files the server accepts in one upload (%d)."
+msgstr "Ne vairāk par failu skaitu, ko serveris pieņem vienā augšupielādē (%d)."
+
+#: includes/settings.php:542
+msgid "Reports per visitor per hour"
+msgstr "Ziņojumi no viena apmeklētāja stundā"
+
+#: includes/settings.php:453
+msgid "Open locations in"
+msgstr "Atvērt vietas"
+
+#: includes/settings.php:460
+msgid "The map service that location links in report emails and the admin open."
+msgstr "Karšu pakalpojums, kurā atveras vietu saites ziņojumu e-pastos un administrācijā."
+
+#: includes/settings.php:424
+msgid "Confirmation"
+msgstr "Apstiprinājums"
+
+#: includes/settings.php:426
+msgid "Email visitors that their report arrived"
+msgstr "Paziņot apmeklētājiem pa e-pastu, ka ziņojums saņemts"
+
+#: includes/settings.php:431
+msgid "Subject"
+msgstr "Temats"
+
+#: includes/settings.php:438
+msgid "Message"
+msgstr "Ziņa"
+
+#: includes/settings.php:441
+msgid "Leave empty to use the text shown. The report number, your site name and address are added below it."
+msgstr "Atstāj tukšu, lai izmantotu redzamo tekstu. Zem tā tiek pievienots ziņojuma numurs, vietnes nosaukums un adrese."
+
+#: includes/settings.php:464
+msgid "Map starts at"
+msgstr "Karte sākas pie"
+
+#: includes/settings.php:467
+msgid "Zoom"
+msgstr "Tuvinājums"
+
+#: includes/settings.php:473
+msgid "Map images"
+msgstr "Kartes attēli"
+
+#: includes/settings.php:480
+msgid "Map credit"
+msgstr "Kartes autortiesības"
+
+#: includes/settings.php:487
+msgid "Place names"
+msgstr "Vietu nosaukumi"
+
+#: includes/settings.php:489
+msgid "Fill in the street or village when a visitor picks a point"
+msgstr "Ierakstīt ielu vai ciemu, kad apmeklētājs izvēlas vietu"
+
+#: includes/settings.php:496
+msgid "usage policy"
+msgstr "lietošanas noteikumi"
+
+#: includes/settings.php:504
+msgid "Place name service"
+msgstr "Vietu nosaukumu pakalpojums"
+
+#: includes/settings.php:401
+msgid "Button text"
+msgstr "Pogas teksts"
+
+#: includes/settings.php:404
+msgid "The button and link that close a report, for example \"Mark as visited\"."
+msgstr "Poga un saite, kas noslēdz ziņojumu, piemēram, “Atzīmēt kā apmeklētu”."
+
+#: includes/settings.php:408
+msgid "Resolved status"
+msgstr "Atrisināta ziņojuma statuss"
+
+#: includes/settings.php:411
+msgid "What a closed report is called in the list, for example \"Visited\"."
+msgstr "Kā noslēgts ziņojums tiek saukts sarakstā, piemēram, “Apmeklēts”."
+
+#: includes/submit.php:83
+msgid "This form has expired. Reload the page and try again."
+msgstr "Forma ir novecojusi. Pārlādē lapu un mēģini vēlreiz."
+
+#: includes/submit.php:89
+msgid "Too many reports. Please try again in an hour."
+msgstr "Pārāk daudz ziņojumu. Mēģini vēlreiz pēc stundas."
+
+#: includes/submit.php:116
+msgid "The report could not be saved. Please try again."
+msgstr "Neizdevās saglabāt. Mēģini vēlreiz."
+
+#: includes/submit.php:145
+msgid "The photos are too large together. Choose fewer or smaller photos and try again."
+msgstr "Foto kopā aizņem pārāk daudz vietas. Izvēlies mazāk vai mazākus foto un mēģini vēlreiz."
+
+#. translators: 1: number of photos, 2: largest allowed photo size, e.g. "8 MB"
+#: includes/submit.php:214
+#, php-format
+msgid "%1$d photo was not added: it is larger than %2$s."
+msgid_plural "%1$d photos were not added: they are larger than %2$s."
+msgstr[0] "%1$d foto netika pievienots: tas ir lielāks par %2$s."
+msgstr[1] "%1$d foto netika pievienoti: tie ir lielāki par %2$s."
+msgstr[2] "%1$d foto netika pievienoti: tie ir lielāki par %2$s."
+
+#. translators: %d: number of photos
+#: includes/submit.php:218
+#, php-format
+msgid "%d photo was not added: use JPG, PNG or WEBP."
+msgid_plural "%d photos were not added: use JPG, PNG or WEBP."
+msgstr[0] "%d foto netika pievienots: izmanto JPG, PNG vai WEBP."
+msgstr[1] "%d foto netika pievienoti: izmanto JPG, PNG vai WEBP."
+msgstr[2] "%d foto netika pievienoti: izmanto JPG, PNG vai WEBP."
+
+#. translators: 1: number of photos left out, 2: how many photos a report takes
+#: includes/submit.php:222
+#, php-format
+msgid "%1$d photo was not added: a report takes up to %2$d."
+msgid_plural "%1$d photos were not added: a report takes up to %2$d."
+msgstr[0] "%1$d foto netika pievienots: ziņojumam var pievienot līdz %2$d foto."
+msgstr[1] "%1$d foto netika pievienoti: ziņojumam var pievienot līdz %2$d foto."
+msgstr[2] "%1$d foto netika pievienoti: ziņojumam var pievienot līdz %2$d foto."
+
+#: includes/submit.php:231
+msgid "A new report has arrived."
+msgstr "Saņemts jauns ziņojums."
+
+#: includes/submit.php:233
+msgid "Place:"
+msgstr "Vieta:"
+
+#: includes/submit.php:234
+msgid "Categories:"
+msgstr "Kategorijas:"
+
+#: includes/submit.php:235
+msgid "Description:"
+msgstr "Apraksts:"
+
+#: includes/submit.php:236
+msgid "Reported by:"
+msgstr "Ziņotājs:"
+
+#: includes/submit.php:237
+msgid "Email:"
+msgstr "E-pasts:"
+
+#: includes/submit.php:240
+msgid "On the map:"
+msgstr "Kartē:"
+
+#: includes/submit.php:243
+msgid "Photos:"
+msgstr "Foto:"
+
+#: includes/submit.php:249
+msgid "Open:"
+msgstr "Atvērt:"
+
+#. translators: %s: the place as the visitor described it
+#: includes/submit.php:252
+#, php-format
+msgid "New report: %s"
+msgstr "Jauns ziņojums: %s"
+
+#. translators: %d: the report's number
+#: includes/submit.php:274
+#, php-format
+msgid "Report number: %d"
+msgstr "Ziņojuma numurs: %d"
+
+#: blocks/editor.js:11
+msgid "Place question"
+msgstr "Jautājums par vietu"
+
+#: blocks/editor.js:12
+msgid "Place example text"
+msgstr "Vietas piemēra teksts"
+
+#: blocks/editor.js:13
+msgid "Place hint"
+msgstr "Vietas paskaidrojums"
+
+#: blocks/editor.js:14
+msgid "Location button"
+msgstr "Atrašanās vietas poga"
+
+#: blocks/editor.js:15
+msgid "Map button"
+msgstr "Kartes poga"
+
+#: blocks/editor.js:16
+msgid "Map hint"
+msgstr "Kartes norāde"
+
+#: blocks/editor.js:17
+msgid "Categories question"
+msgstr "Jautājums par kategorijām"
+
+#: blocks/editor.js:18
+msgid "Description question"
+msgstr "Jautājums par aprakstu"
+
+#: blocks/editor.js:19
+msgid "Description example text"
+msgstr "Apraksta piemēra teksts"
+
+#: blocks/editor.js:20
+msgid "Description hint"
+msgstr "Apraksta paskaidrojums"
+
+#: blocks/editor.js:21
+msgid "Photos question"
+msgstr "Jautājums par foto"
+
+#: blocks/editor.js:22
+msgid "Name question"
+msgstr "Jautājums par vārdu"
+
+#: blocks/editor.js:23
+msgid "Name hint"
+msgstr "Vārda paskaidrojums"
+
+#: blocks/editor.js:24
+msgid "Email question"
+msgstr "Jautājums par e-pastu"
+
+#: blocks/editor.js:25
+msgid "Email hint"
+msgstr "E-pasta paskaidrojums"
+
+#: blocks/editor.js:26
+msgid "Send button"
+msgstr "Nosūtīšanas poga"
+
+#: blocks/editor.js:27
+msgid "Message after sending"
+msgstr "Ziņa pēc nosūtīšanas"
+
+#: blocks/editor.js:28
+msgid "Message while sending"
+msgstr "Ziņa sūtīšanas laikā"
+
+#: blocks/editor.js:29
+msgid "Message when sending fails"
+msgstr "Ziņa, ja nosūtīt neizdodas"
+
+#: blocks/editor.js:30
+msgid "Message while finding the location"
+msgstr "Ziņa, kamēr nosaka atrašanās vietu"
+
+#: blocks/editor.js:31
+msgid "Message when the location is found"
+msgstr "Ziņa, kad vieta noteikta"
+
+#: blocks/editor.js:32
+msgid "Message when the location is not found"
+msgstr "Ziņa, ja vietu noteikt neizdodas"
+
+#: blocks/editor.js:33
+msgid "Message when a point is chosen on the map"
+msgstr "Ziņa, kad vieta izvēlēta kartē"
+
+#: blocks/editor.js:46
+msgid "Fields"
+msgstr "Lauki"
+
+#: blocks/editor.js:47
+msgid "Ask for photos"
+msgstr "Prasīt foto"
+
+#: blocks/editor.js:48
+msgid "Ask for a name"
+msgstr "Prasīt vārdu"
+
+#: blocks/editor.js:50
+msgid "Ask for an email address"
+msgstr "Prasīt e-pastu"
+
+#: blocks/editor.js:51
+msgid "Visitors who give one get a confirmation, set under Reports → Settings."
+msgstr "Kas to norāda, saņem apstiprinājumu, ko iestata sadaļā Ziņojumi → Iestatījumi."
+
+#: blocks/editor.js:55
+msgid "Categories, the recipient and limits are under Reports → Settings."
+msgstr "Kategorijas, saņēmējs un ierobežojumi ir sadaļā Ziņojumi → Iestatījumi."
+
+#: blocks/editor.js:59
+msgid "Wording"
+msgstr "Teksti"
+
+#: blocks/editor.js:60
+msgid "Leave a field empty to use the default text."
+msgstr "Atstāj lauku tukšu, lai izmantotu noklusējuma tekstu."
+
+#: includes/settings.php:200
+#: blocks/editor.js:88
+msgid "Map"
+msgstr "Karte"
+
+#: blocks/editor.js:89
+msgid "Height (px)"
+msgstr "Augstums (px)"
+
+#: blocks/editor.js:90
+msgid "Show photos"
+msgstr "Rādīt foto"
+
+#: blocks/editor.js:90
+msgid "The first photo sent with a report appears in its popup."
+msgstr "Pirmais ar ziņojumu atsūtītais foto parādās tā uznirstošajā logā."
+
+#: blocks/editor.js:91
+msgid "Map description for screen readers"
+msgstr "Kartes apraksts ekrāna lasītājiem"
+
+#: blocks/editor.js:99
+msgid "Resolved Reports Map"
+msgstr "Atrisināto ziņojumu karte"
+
+#: blocks/editor.js:100
+msgid "Resolved reports that have coordinates are shown here on the site, with the place, its categories and the day it was resolved. The description and who sent it stay private."
+msgstr "Vietnē šeit tiek rādīti atrisinātie ziņojumi ar koordinātām: vieta, kategorijas un atrisināšanas diena. Apraksts un sūtītājs paliek privāti."
+
+#: blocks/form/block.json
+msgctxt "block title"
+msgid "Report a Place"
+msgstr "Ziņot par vietu"
+
+#: blocks/form/block.json
+msgctxt "block description"
+msgid "A form for visitors to report a place, with categories, photos and their location."
+msgstr "Forma, kurā apmeklētāji ziņo par vietu ar kategorijām, foto un atrašanās vietu."
+
+#: blocks/form/block.json
+msgctxt "block keyword"
+msgid "report"
+msgstr "ziņot"
+
+#: blocks/form/block.json
+msgctxt "block keyword"
+msgid "form"
+msgstr "forma"
+
+#: blocks/form/block.json
+msgctxt "block keyword"
+msgid "location"
+msgstr "atrašanās vieta"
+
+#: blocks/form/block.json
+msgctxt "block keyword"
+msgid "photo"
+msgstr "foto"
+
+#: blocks/form/block.json
+msgctxt "block keyword"
+msgid "issue"
+msgstr "problēma"
+
+#: blocks/map/block.json
+msgctxt "block title"
+msgid "Resolved Reports Map"
+msgstr "Atrisināto ziņojumu karte"
+
+#: blocks/map/block.json
+msgctxt "block description"
+msgid "A public map of resolved reports, with the place, its categories and the day it was resolved."
+msgstr "Publiska atrisināto ziņojumu karte ar vietu, kategorijām un atrisināšanas dienu."
+
+#: blocks/map/block.json
+msgctxt "block keyword"
+msgid "map"
+msgstr "karte"
+
+#: blocks/map/block.json
+msgctxt "block keyword"
+msgid "reports"
+msgstr "ziņojumi"
+
+#: blocks/map/block.json
+msgctxt "block keyword"
+msgid "resolved"
+msgstr "atrisināts"
+
+#: blocks/map/block.json
+msgctxt "block keyword"
+msgid "leaflet"
+msgstr "leaflet"
+
+#: includes/places-map.php:94
+msgid "A resolved report becomes a place in the layer chosen for its category. Rows follow the saved categories."
+msgstr "Atrisināts ziņojums kļūst par vietu slānī, kas izvēlēts tā kategorijai. Rindas atbilst saglabātajām kategorijām."
+
+#: includes/places-map.php:112
+msgid "The layer for resolved reports in this category."
+msgstr "Slānis atrisinātiem ziņojumiem šajā kategorijā."
+
+#: includes/settings.php:196
+msgid "Texts"
+msgstr "Teksti"
+
+#: includes/settings.php:204
+msgid "Limits"
+msgstr "Ierobežojumi"
+
+#: includes/settings.php:344
+msgid "Settings sections"
+msgstr "Iestatījumu sadaļas"
+
+#: includes/settings.php:397
+msgid "On save, a set replaces the categories and the resolve wording below."
+msgstr "Saglabājot, komplekts aizstāj kategorijas un zemāk norādītos atrisināšanas tekstus."
+
+#: includes/settings.php:427
+msgid "Sent to visitors who give an email address, with the report number."
+msgstr "Tiek nosūtīts apmeklētājiem, kas norāda e-pasta adresi, kopā ar ziņojuma numuru."
+
+#: includes/settings.php:434
+msgid "Leave empty to use the subject shown."
+msgstr "Atstājiet tukšu, lai izmantotu parādīto tematu."
+
+#: includes/settings.php:469
+msgid "Coordinates of your area and a zoom from 1 (world) to 19 (street). Empty starts on the world."
+msgstr "Jūsu apgabala koordinātas un tuvinājums no 1 (pasaule) līdz 19 (iela). Tukšs sāk ar pasauli."
+
+#: includes/settings.php:476
+msgid "A tile URL with {z}, {x} and {y}. The default, OpenStreetMap, is meant for light use."
+msgstr "Flīžu URL ar {z}, {x} un {y}. Noklusējuma OpenStreetMap ir paredzēts nelielai slodzei."
+
+#: includes/settings.php:483
+msgid "Shown in the corner of the map. Links are allowed."
+msgstr "Rāda kartes stūrī. Saites ir atļautas."
+
+#. translators: %s: link to the Nominatim usage policy
+#: includes/settings.php:495
+#, php-format
+msgid "Looked up once and remembered; visitors' IP addresses are not sent. Read the %s."
+msgstr "Meklēts vienreiz un atcerēts; apmeklētāju IP adreses netiek sūtītas. Izlasiet %s."
+
+#: includes/settings.php:507
+msgid "A Nominatim-compatible reverse lookup address, with your key if it needs one."
+msgstr "Ar Nominatim saderīga apgrieztās meklēšanas adrese, ar jūsu atslēgu, ja tā vajadzīga."
+
+#: includes/settings.php:545
+msgid "How many reports one visitor can send in an hour."
+msgstr "Cik ziņojumu viens apmeklētājs var nosūtīt stundā."

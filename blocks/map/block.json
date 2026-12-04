@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "spotsend/map",
+	"title": "Resolved Reports Map",
+	"category": "widgets",
+	"icon": "location-alt",
+	"description": "A public map of resolved reports, with the place, its categories and the day it was resolved.",
+	"keywords": [ "map", "reports", "resolved", "leaflet" ],
+	"textdomain": "spotsend",
+	"attributes": {
+		"height": { "type": "number", "default": 420 },
+		"showPhoto": { "type": "boolean", "default": true },
+		"label": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "raplace-editor",
+	"viewScript": "raplace-map",
+	"style": [ "raplace-leaflet", "file:./style.css" ],
+	"render": "file:./render.php"
+}
